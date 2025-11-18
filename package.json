@@ -1,0 +1,12 @@
+{
+  "name": "my-news",
+  "version": "1.0.0",
+  "description": "<h1 dir=\"rtl\"> مسار بناء قالب أخباري </h1>\r <p dir=\"rtl\">الشيفرة المصدرية لصفحات قالب أخباري الخاص بمسار بناء قالب أخباري ضمن دورة \"تطوير واجهات المستخدم\" المقدمة من أكاديمية حسوب</p>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
